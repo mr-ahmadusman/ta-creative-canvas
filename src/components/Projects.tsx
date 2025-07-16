@@ -107,7 +107,20 @@ export function Projects() {
   };
 
   return (
-    <section id="projects" className="py-20 bg-gradient-subtle">
+    <section id="projects" className="py-20 relative overflow-hidden">
+      {/* Hexagon Pattern Background */}
+      <div className="absolute inset-0 opacity-10">
+        <svg className="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <pattern id="hexagons" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+              <polygon points="10,1 18,6 18,14 10,19 2,14 2,6" fill="none" stroke="hsl(var(--accent))" strokeWidth="0.5"/>
+            </pattern>
+          </defs>
+          <rect width="100%" height="100%" fill="url(#hexagons)" />
+        </svg>
+      </div>
+      <div className="absolute top-20 left-20 w-20 h-20 bg-accent/10 rounded-xl blur-xl rotate-45" />
+      <div className="absolute bottom-20 right-20 w-28 h-28 bg-primary/5 rounded-full blur-2xl" />
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold mb-4 gradient-text">

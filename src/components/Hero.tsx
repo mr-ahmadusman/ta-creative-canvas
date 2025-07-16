@@ -10,11 +10,16 @@ export function Hero() {
   };
 
   return (
-    <section id="home" className="min-h-screen flex items-center justify-center relative overflow-hidden">
-      {/* Background Elements */}
-      <div className="absolute inset-0 bg-gradient-subtle" />
-      <div className="absolute top-20 left-10 w-72 h-72 bg-accent/10 rounded-full blur-3xl" />
-      <div className="absolute bottom-20 right-10 w-96 h-96 bg-primary/5 rounded-full blur-3xl" />
+    <section id="home" className="min-h-screen flex items-center justify-center relative overflow-hidden bg-background">
+      {/* Animated Background */}
+      <div className="absolute inset-0 bg-gradient-to-br from-background via-background to-subtle/50" />
+      <div className="absolute top-20 left-10 w-72 h-72 bg-accent/20 rounded-full blur-3xl animate-pulse" />
+      <div className="absolute bottom-20 right-10 w-96 h-96 bg-primary/10 rounded-full blur-3xl animate-pulse" style={{ animationDelay: "1s" }} />
+      
+      {/* Floating Geometric Shapes */}
+      <div className="absolute top-1/4 left-1/4 w-8 h-8 border border-accent/30 rotate-45 animate-spin" style={{ animationDuration: "20s" }} />
+      <div className="absolute top-3/4 right-1/4 w-6 h-6 bg-accent/20 rounded-full animate-bounce" style={{ animationDelay: "2s" }} />
+      <div className="absolute top-1/2 left-1/6 w-4 h-4 bg-primary/30 transform rotate-45" style={{ animation: "float 4s ease-in-out infinite" }} />
       
       <div className="container mx-auto px-6 text-center relative z-10">
         <div className="max-w-4xl mx-auto">

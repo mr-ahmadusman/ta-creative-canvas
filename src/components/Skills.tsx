@@ -100,7 +100,13 @@ function SkillBar({ skill, index }: SkillBarProps) {
 
 export function Skills() {
   return (
-    <section id="skills" className="py-20">
+    <section id="skills" className="py-20 relative bg-gradient-subtle">
+      {/* Grid Pattern Background */}
+      <div className="absolute inset-0 opacity-20">
+        <div className="absolute inset-0 bg-[linear-gradient(90deg,_hsl(var(--border))_1px,_transparent_1px),linear-gradient(180deg,_hsl(var(--border))_1px,_transparent_1px)] bg-[size:40px_40px]" />
+      </div>
+      <div className="absolute top-10 right-10 w-32 h-32 bg-accent/10 rounded-full blur-2xl" />
+      <div className="absolute bottom-10 left-10 w-40 h-40 bg-primary/5 rounded-full blur-3xl" />
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold mb-4 gradient-text">
